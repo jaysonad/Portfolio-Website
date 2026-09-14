@@ -1,95 +1,281 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description" content="Jayson AD's portfolio showcasing skills in server setup, virtualization, and IT projects. Ready for an entry-level IT role.">
-        <title>Jayson AD's Portfolio</title>
-        <link rel="stylesheet" href="style.css">
-    </head>
-    
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Jayson Amarh-Dodoo's Portfolio - Networking, Systems Administration, Virtualization, and IT Security Specialist.">
+  <title>Jayson Amarh-Dodoo | Network & IT Security Engineer</title>
+  
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
 <body>
-    <header>
-        <nav>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
 
-    <section id="home">
-        <h1>Welcome to My Portfolio</h1>
-        <p>Hi, I'm Jayson AD, an IT student and aspiring professional in the tech space.</p>
-    </section>
+  <!-- Background Animated Canvas Grid -->
+  <canvas id="bg-canvas"></canvas>
 
-    <section id="about">
-        <h2>About Me</h2>
-        <img src="images/Me_AI.jpg" alt="Jayson AD">
-        <p>Hi, I’m Jayson Amarh-Dodoo, an aspiring IT professional currently completing an embedded program through Durham College and Ontario Tech University. I’ll graduate from Durham College in 2025 and from Ontario Tech University in 2027.
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">&lt;JaysonAD /&gt;</a>
+      <ul class="nav-links">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="https://github.com/jaysonad" target="_blank" class="btn btn-outline nav-btn">
+        <i class="fab font-github"></i> GitHub Profile
+      </a>
+    </div>
+  </nav>
 
-            I have hands-on experience in server setup, virtualization, scripting, and system administration, equipping me with the skills to excel in modern IT environments. I’m passionate about applying my technical expertise to solve real-world challenges and am eager to contribute to a dynamic team in an entry-level IT role. With a strong work ethic and a commitment to continuous learning, I’m ready to launch my career in tech.</p>
-    </section>
-
-    <section id="projects">
-        <h2>Projects</h2> 
-    
-        <!-- Project One -->
-        <div class="project 1">
-            <h3>Project One</h3>
-            <p>A responsive text-to-speech website built with HTML, CSS, and JavaScript.</p>
-            <a href="https://jaysonad.github.io/Javascript-projects/TextToSpeech/" target="_blank">
-                <img src="images/Chat.jpg" alt="Project 1">
-            </a>
+  <!-- Hero Section -->
+  <section id="home" class="hero-section">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="status-badge">
+          <span class="status-dot"></span> Open for Engineering & IT Roles
         </div>
-    
-        <!-- Project Two -->
-        <div class="project">
-            <h3>Project Two</h3>
-            <p>A dynamic blog platform developed using React and Node.js.</p>
-            <a href="https://example.com/project2" target="_blank">
-                <img src="images/Weather app.jpg" alt="Project 2">
-            </a>
+        <h1 class="hero-title">
+          Hi, I'm <span class="gradient-text">Jayson Amarh-Dodoo</span>
+        </h1>
+        <h2 class="hero-subtitle">
+          Networking & IT Security | Systems Infrastructure | Software
+        </h2>
+        <p class="hero-desc">
+          Undergraduate student specialized in virtualized server infrastructure, enterprise network administration, and modern software development.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">
+            View Projects <i class="fas fa-arrow-right"></i>
+          </a>
+          <a href="#contact" class="btn btn-secondary">Get In Touch</a>
         </div>
-    
-        <!-- Project Three -->
-        <div class="project">
-            <h3>Project Three</h3>
-            <p>A dynamic, mobile-friendly calculator built with precision and styled using Bootstrap for a seamless user experience</p>
-            <a href="https://jaysonad.github.io/Javascript-projects/Calaculator%20(inspired)/" target="_blank">
-                <img src="images/Calculator App.webp" alt="Project 3">
-            </a>
+      </div>
+
+      <!-- Interactive Cyber Terminal -->
+      <div class="terminal-card">
+        <div class="terminal-header">
+          <div class="terminal-dots">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+          </div>
+          <span class="terminal-title">jayson@sys-ops:~</span>
         </div>
-    </section>
-    
+        <div class="terminal-body" id="terminal-body">
+          <p class="term-line"><span class="term-prompt">user@jayson-ad:~$</span> systemctl status profile.service</p>
+          <p class="term-out term-success">● profile.service - Loaded: active (running)</p>
+          <p class="term-out">Main PID: 2026 (networking_sec)</p>
+          <p class="term-out">Tasks: Systems Admin, Server Virtualization, Python Automation</p>
+          <p class="term-line"><span class="term-prompt">user@jayson-ad:~$</span> type 'help' for available commands</p>
+        </div>
+        <div class="terminal-input-row">
+          <span class="term-prompt">user@jayson-ad:~$</span>
+          <input type="text" id="term-input" placeholder="try 'skills', 'about', or 'projects'..." autocomplete="off">
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <section id="contact">
-        <h2>Contact</h2>
-        <form>
-            <label for="name">Name:</label>
-            <input type="text" id="name" name="name" required>
+  <!-- About Section -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title"><span>01.</span> About Me</h2>
+      <div class="about-grid">
+        <div class="about-img-wrapper">
+          <img src="images/Me_AI.jpg" alt="Jayson Amarh-Dodoo" class="about-img" onerror="this.src='https://images.unsplash.com/photo-1534972195531-d756b9bfa9f2?auto=format&fit=crop&w=800&q=80'">
+          <div class="img-backdrop"></div>
+        </div>
+        <div class="about-text">
+          <p>
+            I’m an aspiring IT professional currently completing an embedded program through <strong>Durham College</strong> and <strong>Ontario Tech University</strong>.
+          </p>
+          <p>
+            I have hands-on experience in server setup, virtualization, scripting, and system administration, equipping me with the technical skillset required to excel in modern enterprise IT and cybersecurity environments.
+          </p>
+          <div class="education-cards">
+            <div class="edu-card">
+              <i class="fas fa-graduation-cap edu-icon"></i>
+              <div>
+                <h4>Durham College</h4>
+                <p>Diploma • Expected 2025</p>
+              </div>
+            </div>
+            <div class="edu-card">
+              <i class="fas fa-university edu-icon"></i>
+              <div>
+                <h4>Ontario Tech University</h4>
+                <p>B.Tech Networking & IT Security • Expected 2027</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-            <label for="email">Email:</label>
-            <input type="email" id="email" name="email" required>
+  <!-- Skills Section -->
+  <section id="skills" class="section bg-alt">
+    <div class="container">
+      <h2 class="section-title"><span>02.</span> Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-category">
+          <h3><i class="fas fa-network-wired"></i> Networking & Security</h3>
+          <ul class="skill-list">
+            <li>Cisco AnyConnect / VPNs</li>
+            <li>ARP & DHCP Snooping</li>
+            <li>DMVPN & Static Trunking</li>
+            <li>Firewall & Security Protocols</li>
+          </ul>
+        </div>
+        <div class="skill-category">
+          <h3><i class="fas fa-server"></i> Systems & Cloud</h3>
+          <ul class="skill-list">
+            <li>Server Virtualization (VMware/Hyper-V)</li>
+            <li>Linux & Windows Administration</li>
+            <li>AWS EC2 & Cloud Deployment</li>
+            <li>Docker Containers & Nginx</li>
+          </ul>
+        </div>
+        <div class="skill-category">
+          <h3><i class="fas fa-code"></i> Scripting & DevOps</h3>
+          <ul class="skill-list">
+            <li>Python Automation & Scripting</li>
+            <li>GitHub Actions / CI-CD</li>
+            <li>Puppet Infrastructure Management</li>
+            <li>Power BI & Data Analytics</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
 
-            <label for="message">Message:</label>
-            <textarea id="message" name="message" required></textarea>
+  <!-- Projects Section -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2 class="section-title"><span>03.</span> Featured Projects</h2>
+      <div class="projects-grid">
+        
+        <!-- Project 1 -->
+        <div class="project-card">
+          <div class="project-img-box">
+            <img src="images/Chat.jpg" alt="Text to Speech Application" onerror="this.src='https://images.unsplash.com/photo-1589254065878-42c9da997008?auto=format&fit=crop&w=800&q=80'">
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span>JavaScript</span>
+              <span>Web Speech API</span>
+              <span>CSS3</span>
+            </div>
+            <h3>Text-To-Speech Web App</h3>
+            <p>A responsive, real-time text-to-speech converter tool built with vanilla JavaScript, featuring customizable voice parameters and dynamic controls.</p>
+            <div class="project-links">
+              <a href="https://jaysonad.github.io/Javascript-projects/TextToSpeech/" target="_blank" class="btn btn-sm btn-primary">
+                Live Demo <i class="fas fa-external-link-alt"></i>
+              </a>
+              <a href="https://github.com/jaysonad" target="_blank" class="btn btn-sm btn-outline">
+                <i class="fab fa-github"></i> Source
+              </a>
+            </div>
+          </div>
+        </div>
 
-            <button type="submit">Send</button>
-        </form>
-    </section>
+        <!-- Project 2 -->
+        <div class="project-card">
+          <div class="project-img-box">
+            <img src="images/Weather app.jpg" alt="Dynamic Web Platform" onerror="this.src='https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=800&q=80'">
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span>React</span>
+              <span>Node.js</span>
+              <span>REST API</span>
+            </div>
+            <h3>Dynamic Web Platform</h3>
+            <p>A full-stack web application designed for interactive data visualization, clean API requests, and fast response handling.</p>
+            <div class="project-links">
+              <a href="#" class="btn btn-sm btn-primary">
+                Live Demo <i class="fas fa-external-link-alt"></i>
+              </a>
+              <a href="https://github.com/jaysonad" target="_blank" class="btn btn-sm btn-outline">
+                <i class="fab fa-github"></i> Source
+              </a>
+            </div>
+          </div>
+        </div>
 
-    <footer>
-        <p>&copy; 2024 Jayson AD. All rights reserved.</p>
-        <ul>
-            <li><a href="https://www.linkedin.com/in/jayson-amarh-dodoo-9248ba222/" target="_blank">LinkedIn</a></li>
-            <li><a href="https://github.com/jaysonad" target="_blank">GitHub</a></li>
-        </ul>
-    </footer>
-    
+        <!-- Project 3 -->
+        <div class="project-card">
+          <div class="project-img-box">
+            <img src="images/Calculator App.webp" alt="Precision Calculator App" onerror="this.src='https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=800&q=80'">
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span>Bootstrap</span>
+              <span>JavaScript</span>
+              <span>HTML5</span>
+            </div>
+            <h3>Precision Interactive Calculator</h3>
+            <p>A mobile-friendly, keyboard-accessible calculator built with accurate floating-point operation handling and clean UI feedback.</p>
+            <div class="project-links">
+              <a href="https://jaysonad.github.io/Javascript-projects/Calaculator%20(inspired)/" target="_blank" class="btn btn-sm btn-primary">
+                Live Demo <i class="fas fa-external-link-alt"></i>
+              </a>
+              <a href="https://github.com/jaysonad" target="_blank" class="btn btn-sm btn-outline">
+                <i class="fab fa-github"></i> Source
+              </a>
+            </div>
+          </div>
+        </div>
 
-    <script src="script.js"></script>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section bg-alt">
+    <div class="container contact-container">
+      <h2 class="section-title"><span>04.</span> Get In Touch</h2>
+      <p class="contact-desc">
+        Whether you have an open opportunity, a technical project inquiry, or just want to connect—feel free to drop a message!
+      </p>
+
+      <form class="contact-form" id="contact-form">
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" name="name" placeholder="John Doe" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Your Email</label>
+          <input type="email" id="email" name="email" placeholder="john@example.com" required>
+        </div>
+        <div class="form-group">
+          <label for="message">Your Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Send Message <i class="fas fa-paper-plane"></i></button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-content">
+      <p>&copy; 2026 Jayson Amarh-Dodoo. Built for high performance.</p>
+      <div class="footer-socials">
+        <a href="https://www.linkedin.com/in/jayson-amarh-dodoo-9248ba222/" target="_blank"><i class="fab fa-linkedin"></i></a>
+        <a href="https://github.com/jaysonad" target="_blank"><i class="fab fa-github"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
