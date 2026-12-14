@@ -142,6 +142,9 @@ body::before {
 .cursor-ring.labelled .cursor-label { opacity: 1; }
 .cursor-ring.pressed { transform: scale(0.8); }
 @media (hover: none), (pointer: coarse) { .cursor-ring { display: none; } }
+/* The ring IS the cursor: hide the system arrow (text fields keep their caret) */
+html.ring-cursor, html.ring-cursor * { cursor: none !important; }
+html.ring-cursor input, html.ring-cursor textarea { cursor: text !important; }
 
 /* --- Buttons --- */
 .btn {

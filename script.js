@@ -155,9 +155,10 @@ document.addEventListener('DOMContentLoaded', () => {
   const ring = document.getElementById('cursor-ring');
   const ringLabel = document.getElementById('cursor-label');
   if (finePointer && ring) {
+    document.documentElement.classList.add('ring-cursor');
     const pos = { x: window.innerWidth / 2, y: window.innerHeight / 2 };
     (function follow() {
-      const k = reduceMotion ? 1 : 0.2;
+      const k = reduceMotion ? 1 : 0.45;   // snappy: it's the only pointer now
       pos.x += (mouse.x - pos.x) * k;
       pos.y += (mouse.y - pos.y) * k;
       ring.style.translate = `${pos.x}px ${pos.y}px`;
@@ -172,7 +173,8 @@ document.addEventListener('DOMContentLoaded', () => {
       ring.classList.toggle('hovering', !labelled && !!interactive);
       if (labelled) ringLabel.textContent = labelled.dataset.cursor;
     });
-    document.addEventListener('pointerleave', () => ring.classList.remove('visible'));
+    document.addEventListener('pointermove', () => ring.classList.add('visible'), { passive: true });
+    document.documentElement.addEventListener('mouseleave', () => ring.classList.remove('visible'));
     document.addEventListener('pointerdown', () => ring.classList.add('pressed'));
     document.addEventListener('pointerup', () => ring.classList.remove('pressed'));
   }
